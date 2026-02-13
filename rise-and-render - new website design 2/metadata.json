@@ -1,0 +1,8 @@
+{
+  "name": "Rise and Render - Sustainable Content Guide",
+  "description": "A high-end guide for business owners to build a professional, sustainable content studio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
